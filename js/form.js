@@ -187,7 +187,7 @@
         box.innerHTML = '<h3 style="margin-bottom: var(--space-2xs);">' + (isEnglish ? 'Thank you for reaching out.' : 'תודה על הפנייה.') + '</h3>' +
           '<p style="margin: 0;">' + (isEnglish
             ? 'This service is for property owners only (your own property, or a family member who can act as guarantor), so we are unable to help in this case.'
-            : 'השירות מיועד לבעלי נכס בלבד (שלכם, או של בן משפחה שיכול לערוב), ולכן לא נוכל לסייע במקרה הזה.') + '</p>';
+            : (dq.getAttribute('data-disqualify-msg') || 'השירות מיועד לבעלי נכס בלבד (שלכם, או של בן משפחה שיכול לערוב), ולכן לא נוכל לסייע במקרה הזה.')) + '</p>';
       }
       if (window.gtag) window.gtag('event', 'lead_disqualified', { form_location: location.pathname });
       formWrap.classList.add('is-submitted');
